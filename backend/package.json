@@ -1,0 +1,16 @@
+{
+  "name": "biblioteca-backend",
+  "version": "2.0.0",
+  "description": "API REST de la Biblioteca de Haku (Node.js + PostgreSQL)",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/api.test.js"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}
